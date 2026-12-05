@@ -1,0 +1,58 @@
+{
+  "policy_id": "bluecollar-compat-2026q4",
+  "active_schema_version": "v2.0",
+  "wage_bounds_cny": {
+    "min_monthly": 1800.0,
+    "max_monthly": 35000.0,
+    "ood_high_monthly": 28000.0,
+    "ood_low_monthly": 2200.0
+  },
+  "distance_bounds_km": {
+    "min_km": 0.0,
+    "max_km": 120.0,
+    "ood_max_km": 90.0
+  },
+  "imputation": {
+    "strategy": "trade_region_hierarchical_median",
+    "zero_variance_floor": 1e-6,
+    "default_priors": {
+      "electrician": {"expected_monthly_wage": 8200.0, "years_experience": 4.2, "reliability_score": 0.84, "pit_hire_rate": 0.36},
+      "welder": {"expected_monthly_wage": 8800.0, "years_experience": 5.0, "reliability_score": 0.86, "pit_hire_rate": 0.41},
+      "forklift": {"expected_monthly_wage": 6900.0, "years_experience": 3.5, "reliability_score": 0.82, "pit_hire_rate": 0.38},
+      "assembly": {"expected_monthly_wage": 5800.0, "years_experience": 1.8, "reliability_score": 0.78, "pit_hire_rate": 0.33},
+      "warehouse": {"expected_monthly_wage": 6200.0, "years_experience": 2.4, "reliability_score": 0.80, "pit_hire_rate": 0.35},
+      "courier": {"expected_monthly_wage": 7400.0, "years_experience": 2.0, "reliability_score": 0.79, "pit_hire_rate": 0.31},
+      "general_labor": {"expected_monthly_wage": 5400.0, "years_experience": 1.0, "reliability_score": 0.75, "pit_hire_rate": 0.28}
+    }
+  },
+  "calibration": {
+    "temperature": 1.65,
+    "ood_zscore_threshold": 4.2,
+    "ood_distance_threshold_km": 90.0,
+    "min_confidence_for_model": 0.22,
+    "ece_bins": 5
+  },
+  "degrade_thresholds": {
+    "skill_rule_missing_ratio": 0.35,
+    "regional_floor_missing_ratio": 0.65,
+    "ood_ratio_trigger": 0.40,
+    "parity_drift_alert": 0.12
+  },
+  "regional_urgent_jobs": {
+    "shenzhen": [
+      {"job_id": "URG-SZ-01", "trade": "assembly", "title": "宝安电子厂白班急招装配工", "offered_monthly_wage": 6300.0, "city": "shenzhen", "urgency_level": 5},
+      {"job_id": "URG-SZ-02", "trade": "warehouse", "title": "龙华冷链仓拣货打包员", "offered_monthly_wage": 6700.0, "city": "shenzhen", "urgency_level": 4}
+    ],
+    "suzhou": [
+      {"job_id": "URG-SU-01", "trade": "electrician", "title": "昆山精密园区值班电工急招", "offered_monthly_wage": 8600.0, "city": "suzhou", "urgency_level": 5},
+      {"job_id": "URG-SU-02", "trade": "forklift", "title": "工业园区高位叉车工", "offered_monthly_wage": 7200.0, "city": "suzhou", "urgency_level": 4}
+    ],
+    "zhengzhou": [
+      {"job_id": "URG-ZZ-01", "trade": "assembly", "title": "航空港区产线普工包食宿", "offered_monthly_wage": 5900.0, "city": "zhengzhou", "urgency_level": 5},
+      {"job_id": "URG-ZZ-02", "trade": "courier", "title": "郑东新区直营站点配送员", "offered_monthly_wage": 7500.0, "city": "zhengzhou", "urgency_level": 4}
+    ],
+    "default": [
+      {"job_id": "URG-CN-01", "trade": "general_labor", "title": "周边制造园区直招普工", "offered_monthly_wage": 5600.0, "city": "national", "urgency_level": 4}
+    ]
+  }
+}

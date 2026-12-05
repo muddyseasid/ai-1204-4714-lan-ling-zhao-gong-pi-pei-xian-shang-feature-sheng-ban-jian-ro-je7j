@@ -1,0 +1,103 @@
+{
+  "events": [
+    {
+      "event_id": "EV-001",
+      "worker_id": "W-1001",
+      "job_id": "J-1901",
+      "trade": "electrician",
+      "city": "suzhou",
+      "applied_at": "2026-08-10T09:00:00Z",
+      "hired_at": "2026-08-14T15:00:00Z",
+      "outcome": "HIRED",
+      "offered_monthly_wage": 8400.0
+    },
+    {
+      "event_id": "EV-002",
+      "worker_id": "W-1001",
+      "job_id": "J-1902",
+      "trade": "electrician",
+      "city": "suzhou",
+      "applied_at": "2026-09-25T11:30:00Z",
+      "hired_at": null,
+      "outcome": "REJECTED",
+      "offered_monthly_wage": 8600.0
+    },
+    {
+      "event_id": "EV-003",
+      "worker_id": "W-1001",
+      "job_id": "J-1999",
+      "trade": "electrician",
+      "city": "suzhou",
+      "applied_at": "2026-10-12T08:00:00Z",
+      "hired_at": "2026-10-18T14:00:00Z",
+      "outcome": "HIRED",
+      "offered_monthly_wage": 9100.0
+    },
+    {
+      "event_id": "EV-004",
+      "worker_id": "W-1001",
+      "job_id": "J-2100",
+      "trade": "electrician",
+      "city": "suzhou",
+      "applied_at": "2026-10-20T10:00:00Z",
+      "hired_at": "2026-10-22T10:00:00Z",
+      "outcome": "HIRED",
+      "offered_monthly_wage": 9500.0
+    },
+    {
+      "event_id": "EV-005",
+      "worker_id": "W-1002",
+      "job_id": "J-1910",
+      "trade": "welder",
+      "city": "suzhou",
+      "applied_at": "2026-09-01T10:00:00Z",
+      "hired_at": "2026-09-05T16:00:00Z",
+      "outcome": "HIRED",
+      "offered_monthly_wage": 9200.0
+    },
+    {
+      "event_id": "EV-006",
+      "worker_id": "W-1003",
+      "job_id": "J-1920",
+      "trade": "forklift",
+      "city": "shenzhen",
+      "applied_at": "2026-09-18T10:00:00Z",
+      "hired_at": "2026-09-21T10:00:00Z",
+      "outcome": "HIRED",
+      "offered_monthly_wage": 7100.0
+    },
+    {
+      "event_id": "EV-007",
+      "worker_id": "W-1004",
+      "job_id": "J-1930",
+      "trade": "assembly",
+      "city": "shenzhen",
+      "applied_at": "2026-09-20T09:00:00Z",
+      "hired_at": null,
+      "outcome": "REJECTED",
+      "offered_monthly_wage": 5900.0
+    },
+    {
+      "event_id": "EV-008",
+      "worker_id": "W-1005",
+      "job_id": "J-1940",
+      "trade": "warehouse",
+      "city": "zhengzhou",
+      "applied_at": "2026-09-28T09:00:00Z",
+      "hired_at": "2026-10-02T12:00:00Z",
+      "outcome": "HIRED",
+      "offered_monthly_wage": 6400.0
+    },
+    {
+      "event_id": "EV-009",
+      "worker_id": "W-1006",
+      "job_id": "J-1950",
+      "trade": "courier",
+      "city": "zhengzhou",
+      "applied_at": "2026-10-01T08:30:00Z",
+      "hired_at": null,
+      "outcome": "WITHDRAWN",
+      "offered_monthly_wage": 7200.0
+    }
+  ]
+}

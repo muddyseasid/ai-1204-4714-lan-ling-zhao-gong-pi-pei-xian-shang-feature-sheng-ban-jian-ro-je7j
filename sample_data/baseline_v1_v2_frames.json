@@ -1,0 +1,317 @@
+{
+  "request_time": "2026-10-15T10:00:00Z",
+  "pairs": [
+    {
+      "pair_id": "W-1001::J-2001",
+      "label": 1,
+      "v1_worker": {
+        "uid": "W-1001",
+        "job_type": "电工",
+        "region_code": "suzhou",
+        "cert_tags": "低压电工证,高压电工证",
+        "salary_expect_cny": 8200,
+        "work_years": 6.0,
+        "attendance_rate": 94,
+        "shift_pref": "白班",
+        "commute_limit_km": 18,
+        "registered_days": 180
+      },
+      "v2_worker": {
+        "worker_id": "W-1001",
+        "trade": "electrician",
+        "city": "suzhou",
+        "certifications": ["low_voltage_electrician", "high_voltage_electrician"],
+        "expected_monthly_wage": 8200.0,
+        "years_experience": 6.0,
+        "reliability_score": 0.94,
+        "shift_preference": "day",
+        "max_commute_km": 18.0,
+        "registered_days": 180
+      },
+      "v1_job": {
+        "jid": "J-2001",
+        "job_title": "昆山精密园区值班电工",
+        "job_type": "电工",
+        "region_code": "suzhou",
+        "cert_requirements": "低压电工证",
+        "job_salary_cny": 8800,
+        "req_years": 3.0,
+        "shift": "白班",
+        "distance_km": 8.5,
+        "urgency_level": 5
+      },
+      "v2_job": {
+        "job_id": "J-2001",
+        "title": "昆山精密园区值班电工",
+        "trade": "electrician",
+        "city": "suzhou",
+        "required_certs": ["low_voltage_electrician"],
+        "offered_monthly_wage": 8800.0,
+        "min_years_experience": 3.0,
+        "shift_type": "day",
+        "commute_distance_km": 8.5,
+        "urgency_level": 5
+      }
+    },
+    {
+      "pair_id": "W-1002::J-2002",
+      "label": 1,
+      "v1_worker": {
+        "uid": "W-1002",
+        "job_type": "焊工",
+        "region_code": "suzhou",
+        "cert_tags": "焊工证",
+        "salary_expect_cny": 9000,
+        "work_years": 5.5,
+        "attendance_rate": 91,
+        "shift_pref": "两班倒",
+        "commute_limit_km": 22,
+        "registered_days": 120
+      },
+      "v2_worker": {
+        "worker_id": "W-1002",
+        "trade": "welder",
+        "city": "suzhou",
+        "certifications": ["welding_permit"],
+        "expected_monthly_wage": 9000.0,
+        "years_experience": 5.5,
+        "reliability_score": 0.91,
+        "shift_preference": "rotational",
+        "max_commute_km": 22.0,
+        "registered_days": 120
+      },
+      "v1_job": {
+        "jid": "J-2002",
+        "job_title": "吴江钢结构二保焊工",
+        "job_type": "焊工",
+        "region_code": "suzhou",
+        "cert_requirements": "焊工证",
+        "job_salary_cny": 9500,
+        "req_years": 4.0,
+        "shift": "两班倒",
+        "distance_km": 11.2,
+        "urgency_level": 4
+      },
+      "v2_job": {
+        "job_id": "J-2002",
+        "title": "吴江钢结构二保焊工",
+        "trade": "welder",
+        "city": "suzhou",
+        "required_certs": ["welding_permit"],
+        "offered_monthly_wage": 9500.0,
+        "min_years_experience": 4.0,
+        "shift_type": "rotational",
+        "commute_distance_km": 11.2,
+        "urgency_level": 4
+      }
+    },
+    {
+      "pair_id": "W-1003::J-2003",
+      "label": 1,
+      "v1_worker": {
+        "uid": "W-1003",
+        "job_type": "叉车工",
+        "region_code": "shenzhen",
+        "cert_tags": "叉车证",
+        "salary_expect_cny": 6800,
+        "work_years": 4.0,
+        "attendance_rate": 88,
+        "shift_pref": "白班",
+        "commute_limit_km": 15,
+        "registered_days": 95
+      },
+      "v2_worker": {
+        "worker_id": "W-1003",
+        "trade": "forklift",
+        "city": "shenzhen",
+        "certifications": ["forklift_n1"],
+        "expected_monthly_wage": 6800.0,
+        "years_experience": 4.0,
+        "reliability_score": 0.88,
+        "shift_preference": "day",
+        "max_commute_km": 15.0,
+        "registered_days": 95
+      },
+      "v1_job": {
+        "jid": "J-2003",
+        "job_title": "龙华物流中心高位叉车工",
+        "job_type": "叉车工",
+        "region_code": "shenzhen",
+        "cert_requirements": "叉车证",
+        "job_salary_cny": 7200,
+        "req_years": 2.0,
+        "shift": "白班",
+        "distance_km": 6.4,
+        "urgency_level": 4
+      },
+      "v2_job": {
+        "job_id": "J-2003",
+        "title": "龙华物流中心高位叉车工",
+        "trade": "forklift",
+        "city": "shenzhen",
+        "required_certs": ["forklift_n1"],
+        "offered_monthly_wage": 7200.0,
+        "min_years_experience": 2.0,
+        "shift_type": "day",
+        "commute_distance_km": 6.4,
+        "urgency_level": 4
+      }
+    },
+    {
+      "pair_id": "W-1004::J-2004",
+      "label": 0,
+      "v1_worker": {
+        "uid": "W-1004",
+        "job_type": "装配工",
+        "region_code": "shenzhen",
+        "cert_tags": "健康证",
+        "salary_expect_cny": 6400,
+        "work_years": 1.5,
+        "attendance_rate": 81,
+        "shift_pref": "白班",
+        "commute_limit_km": 10,
+        "registered_days": 45
+      },
+      "v2_worker": {
+        "worker_id": "W-1004",
+        "trade": "assembly",
+        "city": "shenzhen",
+        "certifications": ["health_card"],
+        "expected_monthly_wage": 6400.0,
+        "years_experience": 1.5,
+        "reliability_score": 0.81,
+        "shift_preference": "day",
+        "max_commute_km": 10.0,
+        "registered_days": 45
+      },
+      "v1_job": {
+        "jid": "J-2004",
+        "job_title": "宝安电子厂夜班产线装配",
+        "job_type": "装配工",
+        "region_code": "zhengzhou",
+        "cert_requirements": "叉车证",
+        "job_salary_cny": 5600,
+        "req_years": 3.0,
+        "shift": "夜班",
+        "distance_km": 38.0,
+        "urgency_level": 3
+      },
+      "v2_job": {
+        "job_id": "J-2004",
+        "title": "宝安电子厂夜班产线装配",
+        "trade": "assembly",
+        "city": "zhengzhou",
+        "required_certs": ["forklift_n1"],
+        "offered_monthly_wage": 5600.0,
+        "min_years_experience": 3.0,
+        "shift_type": "night",
+        "commute_distance_km": 38.0,
+        "urgency_level": 3
+      }
+    },
+    {
+      "pair_id": "W-1005::J-2005",
+      "label": 1,
+      "v1_worker": {
+        "uid": "W-1005",
+        "job_type": "仓管",
+        "region_code": "zhengzhou",
+        "cert_tags": "健康证",
+        "hourly_wage": 30.0,
+        "work_years": 3.0,
+        "attendance_rate": 89,
+        "shift_pref": "不限",
+        "commute_limit_km": 20,
+        "registered_days": 65
+      },
+      "v2_worker": {
+        "worker_id": "W-1005",
+        "trade": "warehouse",
+        "city": "zhengzhou",
+        "certifications": ["health_card"],
+        "expected_monthly_wage": 6240.0,
+        "years_experience": 3.0,
+        "reliability_score": 0.89,
+        "shift_preference": "any",
+        "max_commute_km": 20.0,
+        "registered_days": 65
+      },
+      "v1_job": {
+        "jid": "J-2005",
+        "job_title": "航空港冷链仓理货员",
+        "job_type": "仓管",
+        "region_code": "zhengzhou",
+        "cert_requirements": "健康证",
+        "hourly_pay": 32.0,
+        "req_years": 1.0,
+        "shift": "白班",
+        "distance_km": 9.0,
+        "urgency_level": 4
+      },
+      "v2_job": {
+        "job_id": "J-2005",
+        "title": "航空港冷链仓理货员",
+        "trade": "warehouse",
+        "city": "zhengzhou",
+        "required_certs": ["health_card"],
+        "offered_monthly_wage": 6656.0,
+        "min_years_experience": 1.0,
+        "shift_type": "day",
+        "commute_distance_km": 9.0,
+        "urgency_level": 4
+      }
+    },
+    {
+      "pair_id": "W-1006::J-2006",
+      "label": 0,
+      "v1_worker": {
+        "uid": "W-1006",
+        "job_type": "配送员",
+        "region_code": "zhengzhou",
+        "cert_tags": "C1驾照",
+        "salary_expect_cny": 7600,
+        "work_years": 2.0,
+        "attendance_rate": 77,
+        "shift_pref": "白班",
+        "commute_limit_km": 15,
+        "registered_days": 50
+      },
+      "v2_worker": {
+        "worker_id": "W-1006",
+        "trade": "courier",
+        "city": "zhengzhou",
+        "certifications": ["driver_c1"],
+        "expected_monthly_wage": 7600.0,
+        "years_experience": 2.0,
+        "reliability_score": 0.77,
+        "shift_preference": "day",
+        "max_commute_km": 15.0,
+        "registered_days": 50
+      },
+      "v1_job": {
+        "jid": "J-2006",
+        "job_title": "高压配电室维修电工",
+        "job_type": "电工",
+        "region_code": "suzhou",
+        "cert_requirements": "高压电工证,低压电工证",
+        "job_salary_cny": 9200,
+        "req_years": 5.0,
+        "shift": "夜班",
+        "distance_km": 42.0,
+        "urgency_level": 3
+      },
+      "v2_job": {
+        "job_id": "J-2006",
+        "title": "高压配电室维修电工",
+        "trade": "electrician",
+        "city": "suzhou",
+        "required_certs": ["high_voltage_electrician", "low_voltage_electrician"],
+        "offered_monthly_wage": 9200.0,
+        "min_years_experience": 5.0,
+        "shift_type": "night",
+        "commute_distance_km": 42.0,
+        "urgency_level": 3
+      }
+    }
+  ]
+}

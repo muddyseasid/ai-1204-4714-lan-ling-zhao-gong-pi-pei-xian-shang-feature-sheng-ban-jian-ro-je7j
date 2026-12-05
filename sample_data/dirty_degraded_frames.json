@@ -1,0 +1,162 @@
+{
+  "request_time": "2026-10-15T10:00:00Z",
+  "scenario": "cold_start_missing_ood_and_zero_positive_cohort",
+  "pairs": [
+    {
+      "pair_id": "W-COLD-01::J-COLD-01",
+      "label": 0,
+      "v1_worker": {
+        "uid": "W-COLD-01",
+        "job_type": "装配工",
+        "region_code": "shenzhen",
+        "cert_tags": "",
+        "salary_expect_cny": null,
+        "work_years": null,
+        "attendance_rate": null,
+        "shift_pref": null,
+        "commute_limit_km": null,
+        "registered_days": 1
+      },
+      "v2_worker": {
+        "worker_id": "W-COLD-01",
+        "trade": "assembly",
+        "city": "shenzhen",
+        "certifications": [],
+        "expected_monthly_wage": null,
+        "years_experience": null,
+        "reliability_score": null,
+        "shift_preference": "any",
+        "max_commute_km": null,
+        "registered_days": 1
+      },
+      "v1_job": {
+        "jid": "J-COLD-01",
+        "job_title": "宝安新开电子产线冷启普工",
+        "job_type": "装配工",
+        "region_code": "shenzhen",
+        "cert_requirements": "",
+        "job_salary_cny": null,
+        "req_years": null,
+        "shift": "白班",
+        "distance_km": null,
+        "urgency_level": 5
+      },
+      "v2_job": {
+        "job_id": "J-COLD-01",
+        "title": "宝安新开电子产线冷启普工",
+        "trade": "assembly",
+        "city": "shenzhen",
+        "required_certs": [],
+        "offered_monthly_wage": null,
+        "min_years_experience": null,
+        "shift_type": "day",
+        "commute_distance_km": null,
+        "urgency_level": 5
+      }
+    },
+    {
+      "pair_id": "W-OOD-02::J-OOD-02",
+      "label": 0,
+      "v1_worker": {
+        "uid": "W-OOD-02",
+        "job_type": "电工",
+        "region_code": "suzhou",
+        "cert_tags": "低压电工证",
+        "salary_expect_cny": 31000,
+        "work_years": "bad_num",
+        "attendance_rate": null,
+        "shift_pref": "白班",
+        "commute_limit_km": 15,
+        "registered_days": 3
+      },
+      "v2_worker": {
+        "worker_id": "W-OOD-02",
+        "trade": "electrician",
+        "city": "suzhou",
+        "certifications": ["low_voltage_electrician"],
+        "expected_monthly_wage": 31000.0,
+        "years_experience": "bad_num",
+        "reliability_score": null,
+        "shift_preference": "day",
+        "max_commute_km": 15.0,
+        "registered_days": 3
+      },
+      "v1_job": {
+        "jid": "J-OOD-02",
+        "job_title": "异地超远高薪特检电工",
+        "job_type": "电工",
+        "region_code": "suzhou",
+        "cert_requirements": "低压电工证",
+        "job_salary_cny": 32500,
+        "req_years": null,
+        "shift": "白班",
+        "distance_km": 148.0,
+        "urgency_level": 4
+      },
+      "v2_job": {
+        "job_id": "J-OOD-02",
+        "title": "异地超远高薪特检电工",
+        "trade": "electrician",
+        "city": "suzhou",
+        "required_certs": ["low_voltage_electrician"],
+        "offered_monthly_wage": 32500.0,
+        "min_years_experience": null,
+        "shift_type": "day",
+        "commute_distance_km": 148.0,
+        "urgency_level": 4
+      }
+    },
+    {
+      "pair_id": "W-CORRUPT-03::J-CORRUPT-03",
+      "label": 0,
+      "v1_worker": {
+        "uid": "W-CORRUPT-03",
+        "job_type": "",
+        "region_code": "zhengzhou",
+        "cert_tags": null,
+        "salary_expect_cny": -500,
+        "work_years": null,
+        "attendance_rate": null,
+        "shift_pref": null,
+        "commute_limit_km": null,
+        "registered_days": 0
+      },
+      "v2_worker": {
+        "worker_id": "W-CORRUPT-03",
+        "trade": "",
+        "city": "zhengzhou",
+        "certifications": [],
+        "expected_monthly_wage": -500.0,
+        "years_experience": null,
+        "reliability_score": null,
+        "shift_preference": "any",
+        "max_commute_km": null,
+        "registered_days": 0
+      },
+      "v1_job": {
+        "jid": "J-CORRUPT-03",
+        "job_title": "郑州航空港急招普工",
+        "job_type": "普工",
+        "region_code": "zhengzhou",
+        "cert_requirements": "",
+        "job_salary_cny": null,
+        "req_years": null,
+        "shift": null,
+        "distance_km": null,
+        "urgency_level": 5
+      },
+      "v2_job": {
+        "job_id": "J-CORRUPT-03",
+        "title": "郑州航空港急招普工",
+        "trade": "general_labor",
+        "city": "zhengzhou",
+        "required_certs": [],
+        "offered_monthly_wage": null,
+        "min_years_experience": null,
+        "shift_type": "any",
+        "commute_distance_km": null,
+        "urgency_level": 5
+      }
+    }
+  ]
+}

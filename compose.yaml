@@ -1,0 +1,19 @@
+services:
+  job-feat-compat:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "18214:8000"
+    environment:
+      - PYTHONPATH=/app/src
+      - JOB_FEAT_COMPAT_DB=/app/runtime/compat_ledger.sqlite3
+      - JOB_FEAT_COMPAT_POLICY=/app/configs/compat_policy.json
+      - JOB_FEAT_COMPAT_HOST=0.0.0.0
+      - JOB_FEAT_COMPAT_PORT=8000
+    volumes:
+      - compat_runtime_data:/app/runtime
+    restart: unless-stopped
+
+volumes:
+  compat_runtime_data:

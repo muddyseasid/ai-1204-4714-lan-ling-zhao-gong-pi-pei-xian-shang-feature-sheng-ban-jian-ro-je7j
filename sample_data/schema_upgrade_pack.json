@@ -1,0 +1,76 @@
+{
+  "primary_bridge": {
+    "bridge_id": "bridge-v1-v2-primary",
+    "source_version": "v1.0",
+    "target_version": "v2.0",
+    "effective_start": "2026-01-01T00:00:00Z",
+    "effective_end": "2027-01-01T00:00:00Z",
+    "field_mapping": {
+      "uid": "worker_id",
+      "jid": "job_id",
+      "job_type": "trade",
+      "region_code": "city",
+      "cert_tags": "certifications",
+      "cert_requirements": "required_certs",
+      "salary_expect_cny": "expected_monthly_wage",
+      "job_salary_cny": "offered_monthly_wage",
+      "work_years": "years_experience",
+      "req_years": "min_years_experience",
+      "attendance_rate": "reliability_score",
+      "shift_pref": "shift_preference",
+      "shift": "shift_type",
+      "distance_km": "commute_distance_km",
+      "commute_limit_km": "max_commute_km",
+      "job_title": "title"
+    },
+    "transform_rules": {
+      "expected_monthly_wage": {"op": "scale", "factor": 1.0, "fallback_hourly_key": "hourly_wage", "hours_per_month": 208.0},
+      "offered_monthly_wage": {"op": "scale", "factor": 1.0, "fallback_hourly_key": "hourly_pay", "hours_per_month": 208.0},
+      "reliability_score": {"op": "percent_to_unit", "threshold": 1.0}
+    }
+  },
+  "overlapping_conflict_bridge": {
+    "bridge_id": "bridge-v1-v2-overlap-test",
+    "source_version": "v1.0",
+    "target_version": "v2.0",
+    "effective_start": "2026-06-01T00:00:00Z",
+    "effective_end": "2026-12-31T23:59:59Z",
+    "field_mapping": {
+      "uid": "worker_id",
+      "jid": "job_id",
+      "job_type": "trade",
+      "salary_expect_cny": "expected_monthly_wage"
+    },
+    "transform_rules": {}
+  },
+  "upgrade_v21_patch": {
+    "bridge_id": "bridge-v1-v2-primary",
+    "source_version": "v1.0",
+    "target_version": "v2.0",
+    "effective_start": "2026-01-01T00:00:00Z",
+    "effective_end": "2027-01-01T00:00:00Z",
+    "field_mapping": {
+      "uid": "worker_id",
+      "jid": "job_id",
+      "job_type": "trade",
+      "region_code": "city",
+      "cert_tags": "certifications",
+      "cert_requirements": "required_certs",
+      "salary_expect_cny": "expected_monthly_wage",
+      "job_salary_cny": "offered_monthly_wage",
+      "work_years": "years_experience",
+      "req_years": "min_years_experience",
+      "attendance_rate": "reliability_score",
+      "shift_pref": "shift_preference",
+      "shift": "shift_type",
+      "distance_km": "commute_distance_km",
+      "commute_limit_km": "max_commute_km",
+      "job_title": "title"
+    },
+    "transform_rules": {
+      "expected_monthly_wage": {"op": "scale", "factor": 1.05, "fallback_hourly_key": "hourly_wage", "hours_per_month": 216.0},
+      "offered_monthly_wage": {"op": "scale", "factor": 1.05, "fallback_hourly_key": "hourly_pay", "hours_per_month": 216.0},
+      "reliability_score": {"op": "percent_to_unit", "threshold": 1.0}
+    }
+  }
+}
